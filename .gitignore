@@ -8,3 +8,35 @@ wheels/
 
 # Virtual environments
 .venv
+
+
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# dbt generated files
+target/
+dbt_packages/
+logs/
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+profiles.yml
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
