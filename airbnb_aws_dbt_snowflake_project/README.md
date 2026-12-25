@@ -22,25 +22,25 @@ The workflow covers:
           Airbnb Source Data
                   |
                   v
-             AWS S3
+               AWS S3
                   |
                   v
               Snowflake
                   |
                   v
-          BRONZE Layer
-          (Raw Data)
+            BRONZE Layer
+             (Raw Data)
                   |
                   v
-          SILVER Layer
-     (Cleaned & Transformed)
+            SILVER Layer
+       (Cleaned & Transformed)
                   |
                   v
-           GOLD Layer
-     (Business-Ready Models)
+             GOLD Layer
+       (Business-Ready Models)
                   |
                   v
-       Analytics & Reporting
+        Analytics & Reporting
 ```
 
 ## Technologies Used
